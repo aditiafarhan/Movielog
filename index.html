@@ -422,6 +422,7 @@ $('#lcancel').onclick=()=>ldlg.close();$('#dcancel').onclick=()=>ddlg.close();
 [ldlg,ddlg].forEach(d=>d.addEventListener('click',e=>{if(e.target===d)d.close()}));
 route();
 function fit(){document.documentElement.style.setProperty('--k',Math.min(1,(innerHeight-24)/874,(innerWidth-24)/402))}
+  <!-- Update GitHub Pages -->
 fit();addEventListener('resize',fit);
 </script>
 </body>
